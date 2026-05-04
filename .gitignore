@@ -1,0 +1,13 @@
+# Local SQLite memory (per-chat conversation history + embeddings)
+bot_memory.db
+bot_memory.db-shm
+bot_memory.db-wal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
